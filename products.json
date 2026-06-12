@@ -1,0 +1,58 @@
+{
+  "storeName": "اسم متجر السجاد",
+  "categories": [
+    {
+      "name": "سجاد كلاسيك",
+      "image": "classic.jpg",
+      "file": "classic"
+    },
+    {
+      "name": "سجاد فرنسي",
+      "image": "french.jpg",
+      "file": "french"
+    },
+    {
+      "name": "سجاد مودرن",
+      "image": "modern.jpg",
+      "file": "modern"
+    },
+    {
+      "name": "سجاد فندقي",
+      "image": "hotel.jpg",
+      "file": "hotel"
+    },
+    {
+      "name": "سجاد اطفال",
+      "image": "kids.jpg",
+      "file": "kids"
+    },
+    {
+      "name": "سجاد خيش",
+      "image": "jute.jpg",
+      "file": "jute"
+    },
+    {
+      "name": "سجاد بوهيمي",
+      "image": "boho.jpg",
+      "file": "boho"
+    },
+    {
+      "name": "سجاد دائري",
+      "image": "round.jpg",
+      "file": "round"
+    },
+    {
+      "name": "سجاد قص يدوي",
+      "image": "handmade.jpg",
+      "file": "handmade"
+    }
+  ],
+  "products": [
+    {
+      "category": "modern",
+      "name": "MODERN_RUG_01",
+      "image": "sample.jpg",
+      "description": "وصف السجاد هنا"
+    }
+  ]
+}

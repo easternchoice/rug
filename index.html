@@ -1,0 +1,34 @@
+
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<section class="hero">
+<div>
+<h1 id="store"></h1>
+<p>كتالوج السجاد</p>
+</div>
+</section>
+
+<div class="container">
+<h2 class="title">تصنيفات السجاد</h2>
+<div id="cats" class="grid"></div>
+</div>
+
+<script>
+fetch('products.json').then(r=>r.json()).then(d=>{
+store.innerHTML=d.storeName;
+cats.innerHTML=d.categories.map(c=>`
+<a class="card" href="${c.file}.html">
+<img src="images/categories/${c.image}">
+<h3>${c.name}</h3>
+</a>`).join('');
+});
+</script>
+
+</body>
+</html>

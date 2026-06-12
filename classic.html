@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="back" href="index.html">← الرئيسية</a>
+
+<div class="container">
+<h1 class="title" id="title"></h1>
+<div id="products" class="grid"></div>
+</div>
+
+<script>
+let cat=location.pathname.split('/').pop().split('.')[0];
+
+fetch('products.json').then(r=>r.json()).then(d=>{
+let c=d.categories.find(x=>x.file==cat);
+title.innerHTML=c.name;
+
+let items=d.products.filter(x=>x.category==cat);
+
+products.innerHTML=items.length ? items.map(x=>`
+<div class="product">
+<img src="images/products/${x.image}">
+<h3>${x.name}</h3>
+<p>${x.description}</p>
+</div>`).join('') :
+'<h3>أضف منتجاتك هنا</h3>';
+});
+</script>
+
+</body>
+</html>
